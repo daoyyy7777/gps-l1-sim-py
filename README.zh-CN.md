@@ -10,6 +10,10 @@
 
 ## 第一次运行
 
+**[下载 Windows 64 位单文件版](https://github.com/daoyyy7777/gps-l1-sim-py/releases)**。在 Assets 下选择 `.exe` 文件，保存到可写目录后双击即可，无需安装 Python。按 F1 查看许可。校验、自检和打包方法见 [Windows 说明](windows/README.md)。
+
+### 从 Python 运行
+
 推荐 64 位 Python 3.12，也支持 3.11。Windows 下在项目目录打开 PowerShell，逐行执行。
 
 ```powershell

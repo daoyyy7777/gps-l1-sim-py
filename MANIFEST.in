@@ -3,3 +3,4 @@ recursive-include checks *.py
 recursive-include docs *.md *.png
 recursive-include validation *.json *.txt *.csv
 recursive-include tests *.py *.25n *.08n
+recursive-include windows *.py *.txt *.md

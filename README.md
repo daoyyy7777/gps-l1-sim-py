@@ -10,6 +10,10 @@ The repository includes public broadcast ephemerides, a synthetic track and thre
 
 ## First run
 
+**[Download the Windows x64 executable](https://github.com/daoyyy7777/gps-l1-sim-py/releases)** under Assets and double-click it in a writable folder. Python is included. Press F1 for licenses. See the [Windows guide](windows/README.md) for checksums, the built-in self-test and build instructions.
+
+### Run from Python
+
 Use 64-bit CPython 3.11 or 3.12. Run the following from the repository root.
 
 ```sh
