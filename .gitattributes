@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.25n -text -whitespace
+*.08n -text -whitespace
+*.csv -text whitespace=cr-at-eol
+*.nmea -text
+*.log -text

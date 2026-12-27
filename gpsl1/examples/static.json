@@ -1,0 +1,19 @@
+{
+  "nav": "@demo/brdc1560.25n",
+  "start": "2025-06-05 21:38:20",
+  "seconds": 120.0,
+  "mode": "static",
+  "lat": 23.1,
+  "lon": 113.3,
+  "height": 42.0,
+  "track": "",
+  "fs_mhz": 8,
+  "step_ms": 10,
+  "mask_deg": 10.0,
+  "atmosphere": true,
+  "noise": true,
+  "cn0": 50.0,
+  "seed": 20251201,
+  "output": "runs",
+  "name": "static"
+}

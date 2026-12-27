@@ -1,0 +1,91 @@
+{
+  "case": "static",
+  "prns": [
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    16,
+    17,
+    27,
+    30
+  ],
+  "input_bytes": 1920000000,
+  "signal_sha256": "ec12bbdb9b96502710b391a2ee24ae06b55fb8b91a020069bf8bdb003c3b75f6",
+  "receiver_sha256": "a7dc059876ad2b24577cbed1861298a5626dcfe97d6cc647f43591dbd306caef",
+  "arguments": [
+    "-sig",
+    "L1CA",
+    "-prn",
+    "1-32",
+    "-fmt",
+    "CS8",
+    "-f",
+    "8",
+    "-fo",
+    "1575.42",
+    "-IQ",
+    "2",
+    "-ti",
+    "0",
+    "-opt",
+    "options.conf",
+    "-log",
+    "receiver.log",
+    "-nmea",
+    "solution.nmea",
+    "input.iq"
+  ],
+  "examples_sha256": {
+    "static.json": "efc7f6d92bd6d5c505a8d8d10e24409da0b567c753473e353c1d5eb3ef40f1bc",
+    "brdc1560.25n": "f9c8ee181adc3e722a00a685b1500663722bf155679b6ba10147e1ead79ee45d"
+  },
+  "evidence_sha256": {
+    "receiver.txt": "3a6acab78a6a488ea6d66ff8784f948b3737fc08c742f030f7aba341883b2d3d",
+    "nmea.txt": "2ca2bbaa33d5786e804db0a15dbcaf3b272d1b03347bd06d9452bdf9de88775f",
+    "ephemeris.csv": "fabd8d9d86122257669bb59c1c70a4af8b48ceda8cdafd9732bf1a6d8a9c43ba"
+  },
+  "position": {
+    "duration_s": 120,
+    "fixes": 91,
+    "first_s": 29.0,
+    "last_s": 119.0,
+    "missing_before_first": 29,
+    "missing_after_first": [],
+    "used_sv_range": [
+      8,
+      10
+    ],
+    "horizontal_m": {
+      "mean": 0.208185,
+      "p95": 0.37992,
+      "max": 0.495671
+    },
+    "absolute_vertical_m": {
+      "mean": 0.362275,
+      "p95": 0.8285,
+      "max": 0.993
+    },
+    "spatial_m": {
+      "mean": 0.442409,
+      "p95": 0.890726,
+      "max": 1.035322
+    },
+    "nmea_lines": 517,
+    "warnings": 12,
+    "pntpos_errors": 12,
+    "pntpos_after_first": 0,
+    "parity_errors": {},
+    "losses": {}
+  },
+  "navigation": {
+    "decoded_subframes": 181,
+    "matched_ephemerides": 10,
+    "delay_range_s": [
+      0.068,
+      0.081
+    ]
+  }
+}

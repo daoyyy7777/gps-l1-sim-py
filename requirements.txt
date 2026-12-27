@@ -1,0 +1,5 @@
+# Runtime dependencies for 64-bit CPython 3.11 / 3.12.
+numpy==1.26.4
+scipy==1.13.1
+numba==0.60.0
+llvmlite==0.43.0

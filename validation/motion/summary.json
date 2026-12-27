@@ -1,0 +1,96 @@
+{
+  "case": "motion",
+  "prns": [
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    16,
+    17,
+    27,
+    30
+  ],
+  "input_bytes": 1920000000,
+  "signal_sha256": "68f1a1bda02bad320bb54c469fbd1104c582f45397bc9226cd89417b5634cbec",
+  "receiver_sha256": "a7dc059876ad2b24577cbed1861298a5626dcfe97d6cc647f43591dbd306caef",
+  "arguments": [
+    "-sig",
+    "L1CA",
+    "-prn",
+    "1-32",
+    "-fmt",
+    "CS8",
+    "-f",
+    "8",
+    "-fo",
+    "1575.42",
+    "-IQ",
+    "2",
+    "-ti",
+    "0",
+    "-opt",
+    "options.conf",
+    "-log",
+    "receiver.log",
+    "-nmea",
+    "solution.nmea",
+    "input.iq"
+  ],
+  "examples_sha256": {
+    "motion.json": "ede63d0e27cf865ce7f2f7e94a98d4465bbef5c501a8963e93d33051dd22b511",
+    "brdc1560.25n": "f9c8ee181adc3e722a00a685b1500663722bf155679b6ba10147e1ead79ee45d",
+    "motion.csv": "4718b051a456a81c9afb8bf3ee916dccb6f24a3a22b980add6852e16e1210b4a"
+  },
+  "evidence_sha256": {
+    "receiver.txt": "daf8301d8fc4473ecb4f308093037ddc8f84eca52aa9ac3084e26926f771d6c9",
+    "nmea.txt": "570c2c74c899e873d170b1975a40200f1b1e57c2f813c6c9557840aa4f6115cd",
+    "ephemeris.csv": "fabd8d9d86122257669bb59c1c70a4af8b48ceda8cdafd9732bf1a6d8a9c43ba"
+  },
+  "position": {
+    "duration_s": 120,
+    "fixes": 91,
+    "first_s": 28.98,
+    "last_s": 119.0,
+    "missing_before_first": 29,
+    "missing_after_first": [],
+    "used_sv_range": [
+      8,
+      10
+    ],
+    "horizontal_m": {
+      "mean": 0.191382,
+      "p95": 0.37497,
+      "max": 0.487025
+    },
+    "absolute_vertical_m": {
+      "mean": 0.380693,
+      "p95": 0.798749,
+      "max": 1.060816
+    },
+    "spatial_m": {
+      "mean": 0.449957,
+      "p95": 0.816155,
+      "max": 1.070565
+    },
+    "nmea_lines": 516,
+    "warnings": 53,
+    "pntpos_errors": 12,
+    "pntpos_after_first": 0,
+    "parity_errors": {},
+    "losses": {
+      "G03": 13,
+      "G15": 19,
+      "G32": 9
+    }
+  },
+  "navigation": {
+    "decoded_subframes": 181,
+    "matched_ephemerides": 10,
+    "delay_range_s": [
+      0.068,
+      0.081
+    ]
+  }
+}
